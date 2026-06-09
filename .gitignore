@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node (for docx report generation only)
+node_modules/
+package.json
+package-lock.json
+
+# Runtime outputs
+runs/
+*.pt
+*.onnx
+*.torchscript
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Data (keep structure but not large files)
+data/WM811K/*.pkl
+data/WM811K/*.npy
+data/WM811K_YOLO/
+
+# Keep docs
+!docs/
+docs/*.pt
+docs/*.onnx
