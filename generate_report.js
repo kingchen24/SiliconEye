@@ -88,7 +88,7 @@ function coverPage() {
       spacing: { after: 200 },
       children: [
         new TextRun({
-          text: "Wafer Defect Detection System",
+          text: "SiliconEye — Wafer Defect Detection System",
           size: 52, bold: true, color: C.primary, font: "Arial"
         }),
       ],
@@ -98,7 +98,7 @@ function coverPage() {
       spacing: { after: 600 },
       children: [
         new TextRun({
-          text: "AI-Based Intelligent Wafer Defect Detection & Classification",
+          text: "SiliconEye — AI-Based Intelligent Wafer Defect Detection & Classification",
           size: 24, color: C.accent, font: "Arial"
         }),
       ],
@@ -145,7 +145,7 @@ function coverPage() {
 function overviewSection() {
   return [
     hp("1. Project Overview", HeadingLevel.HEADING_1),
-    bp("This project builds a complete intelligent wafer defect detection system based on the WM-811K public wafer dataset. The system leverages deep learning (YOLOv11) to automatically identify and precisely locate 8 common wafer defect types, including Scratch, Donut, Center, Edge-Loc, and more. It covers the full pipeline from data preprocessing, augmentation, model training, evaluation, to inference deployment and visualization analysis."),
+    bp("SiliconEye builds a complete intelligent wafer defect detection system based on the WM-811K public wafer dataset. The system leverages deep learning (YOLOv11) to automatically identify and precisely locate 8 common wafer defect types, including Scratch, Donut, Center, Edge-Loc, and more. It covers the full pipeline from data preprocessing, augmentation, model training, evaluation, to inference deployment and visualization analysis."),
 
     // Key metrics table
     new Table({
@@ -458,7 +458,7 @@ const doc = new Document({
               alignment: AlignmentType.RIGHT,
               border: { bottom: { style: BorderStyle.SINGLE, size: 4, color: C.accent, space: 4 } },
               children: [
-                new TextRun({ text: "Wafer Defect Detection System  |  Project Report", size: 18, color: C.gray, italics: true }),
+                new TextRun({ text: "SiliconEye  |  Project Report", size: 18, color: C.gray, italics: true }),
               ],
             }),
           ],
@@ -490,7 +490,7 @@ const doc = new Document({
   ],
 });
 
-const OUTPUT = path.join(__dirname, "docs", "Project_Report_Wafer_Defect_Detection.docx");
+const OUTPUT = path.join(__dirname, "docs", "SiliconEye_Project_Report.docx");
 Packer.toBuffer(doc).then(buffer => {
   fs.writeFileSync(OUTPUT, buffer);
   console.log("Report generated: " + OUTPUT);

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 ===============================================================================
-  晶圆缺陷智能检测系统 (Wafer Defect Intelligent Detection System)
+  SiliconEye — 晶圆缺陷智能检测系统
   =======================================================================
   基于PyTorch + YOLOv11 + OpenCV 的WM-811K晶圆缺陷检测全流程系统。
 
@@ -324,7 +324,7 @@ def cmd_viz(args):
 
 def main():
     parser = argparse.ArgumentParser(
-        description="晶圆缺陷智能检测系统 - Wafer Defect Detection System",
+        description="SiliconEye — 晶圆缺陷智能检测系统",
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""
 示例:

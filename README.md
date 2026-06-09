@@ -1,4 +1,4 @@
-# 晶圆缺陷智能检测系统 (Wafer Defect Intelligent Detection System)
+# SiliconEye — 晶圆缺陷智能检测系统
 
 > 基于 PyTorch + YOLOv11 + OpenCV，面向 WM-811K 晶圆数据集的缺陷检测与分类系统。
 

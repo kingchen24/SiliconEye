@@ -89,9 +89,9 @@ def draw_overall_architecture():
     ax.axis("off")
 
     # 标题
-    ax.text(10, 13.3, "[!] 晶圆缺陷智能检测系统  总体架构",
+    ax.text(10, 13.3, "[!] SiliconEye  晶圆缺陷智能检测系统  总体架构",
             ha="center", va="center", fontsize=20, color="white", fontweight="bold")
-    ax.text(10, 12.5, "Wafer Defect Intelligent Detection System Architecture",
+    ax.text(10, 12.5, "SiliconEye — Wafer Defect Intelligent Detection System Architecture",
             ha="center", va="center", fontsize=12, color=COLORS["secondary"])
 
     # ===== Layer 1: 数据层 =====
@@ -121,7 +121,7 @@ def draw_overall_architecture():
     draw_rounded_box(ax, 5, by-0.1, 6, 1.0, COLORS["purple"],
                     "YOLOv11 (n/s/m/l/x)\nBackbone + Neck + Head", "white", 9)
     draw_rounded_box(ax, 15, by-0.1, 6, 1.0, COLORS["purple"],
-                    "预训练权重迁移\nCOCO → Wafer Defect", "white", 9)
+                    "预训练权重迁移\nCOCO → SiliconEye", "white", 9)
 
     # ===== Layer 3: 训练层 =====
     ty = 5.6
@@ -392,9 +392,9 @@ def draw_tech_stack():
     ax.axis("off")
 
     # 标题
-    ax.text(10, 11.5, " 晶圆缺陷智能检测系统  项目技术全景",
+    ax.text(10, 11.5, " SiliconEye  晶圆缺陷智能检测系统  项目技术全景",
             ha="center", fontsize=20, color="white", fontweight="bold")
-    ax.text(10, 10.8, "Wafer Defect Detection — Full-Stack AI Solution",
+    ax.text(10, 10.8, "SiliconEye — Full-Stack AI Solution for Wafer Defect Detection",
             ha="center", fontsize=12, color=COLORS["secondary"])
 
     # ===== 核心能力三层 =====
@@ -457,7 +457,7 @@ def draw_project_value():
     ax.set_facecolor(COLORS["bg"])
     ax.axis("off")
 
-    ax.text(10, 11.5, " 晶圆缺陷智能检测系统  项目价值与成果",
+    ax.text(10, 11.5, " SiliconEye  晶圆缺陷智能检测系统  项目价值与成果",
             ha="center", fontsize=20, color="white", fontweight="bold")
 
     # 列1: 解决的问题
